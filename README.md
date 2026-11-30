@@ -5,7 +5,7 @@ BO Platformer game van Finn van der Westen
 
 ### 25 november 2026
 ##### Opdrachten afgerond:
-Movement - Animaties - Taking damage - Moving platforms - Patrolling enemy - Cinemachine en Health bar
+Movement - Animaties - Double jump - Taking damage - Moving platforms - Patrolling enemy - Cinemachine en Health bar
 
  ### 26 november 2026
 ##### Opdrachten afgerond:
