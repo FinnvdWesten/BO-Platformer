@@ -11,7 +11,7 @@ public class Coin : MonoBehaviour
         {
             Player player = collision.gameObject.GetComponent<Player>();
             player.coins += 1;
-            player.PlaySFX(coinClip);
+            player.PlaySFX(coinClip, 0.4f);
             Destroy(gameObject);
         }
     }

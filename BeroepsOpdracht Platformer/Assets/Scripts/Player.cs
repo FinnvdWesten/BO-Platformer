@@ -124,9 +124,10 @@ public class Player : MonoBehaviour
         UnityEngine.SceneManagement.SceneManager.LoadScene(UnityEngine.SceneManagement.SceneManager.GetActiveScene().name);
     }
 
-    public void PlaySFX(AudioClip audioClip)
+    public void PlaySFX(AudioClip audioClip, float volume = 1f)
     {
         audioSource.clip = audioClip;
+        audioSource.volume = volume;
         audioSource.Play(); 
     }
 }
