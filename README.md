@@ -10,3 +10,8 @@ Movement - Animaties - Double jump - Taking damage - Moving platforms - Patrolli
  ### 26 november 2026
 ##### Opdrachten afgerond:
 Collectables - Winning - More Levels
+
+
+### 1 december 2026
+##### Opdrachten afgerond:
+Sound effects
