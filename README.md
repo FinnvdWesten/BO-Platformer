@@ -15,3 +15,8 @@ Collectables - Winning - More Levels
 ### 1 december 2026
 ##### Opdrachten afgerond:
 Sound effects - Pause menu
+
+
+### 2 december 2026
+##### Opdrachten afgerond:
+Main menu
