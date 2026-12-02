@@ -19,4 +19,4 @@ Sound effects - Pause menu
 
 ### 2 december 2026
 ##### Opdrachten afgerond:
-Main menu
+Main menu - Coin UI
