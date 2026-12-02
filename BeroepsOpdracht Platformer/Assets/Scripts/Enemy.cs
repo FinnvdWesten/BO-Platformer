@@ -15,8 +15,6 @@ public class Enemy : MonoBehaviour
 
     void Update()
     {
-
-        Debug.Log(Vector2.Distance(transform.position, points[i].position));
         if (Vector2.Distance(transform.position, points[i].position) < waypointMargin)
         {
             i++;
