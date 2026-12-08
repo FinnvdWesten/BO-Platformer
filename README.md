@@ -45,4 +45,5 @@ Bounce pad
 ### 8 december 2026
 ##### Opdrachten afgerond:
 Level select -
-Level saving
+Level saving -
+Powerups
