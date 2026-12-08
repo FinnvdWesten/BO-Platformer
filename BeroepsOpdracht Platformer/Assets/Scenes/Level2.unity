@@ -3413,7 +3413,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6db3fbb39c78c3342a2bdbda6fc2f706, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nextLevelName: Level2
+  nextLevelName: Level3
+  nextLevelValue: 3
 --- !u!1 &2067118158
 GameObject:
   m_ObjectHideFlags: 0
