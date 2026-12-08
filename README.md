@@ -47,4 +47,5 @@ Bounce pad
 Level select -
 Level saving -
 Powerups -
-Doors
+Doors -
+Coyote time
