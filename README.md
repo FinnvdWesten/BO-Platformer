@@ -49,4 +49,5 @@ Level saving -
 Powerups -
 Doors -
 Coyote time -
-Jump buffer
+Jump buffer -
+Variable jump
