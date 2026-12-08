@@ -1,6 +1,7 @@
 using System.Collections;
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.Rendering;
 using UnityEngine.UI;
 
 public class Player : MonoBehaviour
@@ -25,6 +26,9 @@ public class Player : MonoBehaviour
     private bool isGrounded;
 
     public int extraJumpsValue = 1;
+    public float coyoteTime = 0.2f;
+    private float coyoteTimeCounter;
+
     [SerializeField]private int extraJumps;
     void Start()
     {
@@ -43,15 +47,21 @@ public class Player : MonoBehaviour
 
         if(isGrounded)
         {
+            coyoteTimeCounter = coyoteTime;
             extraJumps = extraJumpsValue;
+        }
+        else
+        {
+            coyoteTimeCounter -= Time.deltaTime;
         }
 
         if(Input.GetKeyDown(KeyCode.Space))
         {
-            if (isGrounded)
+            if (coyoteTimeCounter > 0f)
             {
                 rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
                 PlaySFX(jumpClip);
+                coyoteTimeCounter = 0f;
             }
             else if(extraJumps > 0)
             {
