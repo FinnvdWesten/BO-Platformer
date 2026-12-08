@@ -20,3 +20,8 @@ Sound effects - Pause menu
 ### 2 december 2026
 ##### Opdrachten afgerond:
 Main menu - Coin UI - Bounce pad
+
+
+### 8 december 2026
+##### Opdrachten afgerond:
+Level select
