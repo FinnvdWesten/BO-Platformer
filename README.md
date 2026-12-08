@@ -46,4 +46,5 @@ Bounce pad
 ##### Opdrachten afgerond:
 Level select -
 Level saving -
-Powerups
+Powerups -
+Doors
