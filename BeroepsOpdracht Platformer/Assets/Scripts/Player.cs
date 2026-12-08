@@ -10,6 +10,7 @@ public class Player : MonoBehaviour
     public int health = 100;
     public float moveSpeed = 5f;
     public float jumpForce = 5f;
+    public float jumpContinuesForce = 1f;
     public Transform groundCheck;
     public float groundCheckRadius = 0.2f;
     public LayerMask groundLayer;
@@ -83,6 +84,11 @@ public class Player : MonoBehaviour
                 PlaySFX(jumpClip);
                 jumpBufferCounter = 0f;
             }
+        }
+
+        if(Input.GetKey(KeyCode.Space) && rb.linearVelocityY > 0)
+        {
+            rb.AddForceY(jumpContinuesForce);
         }
 
         SetAnimation(moveInput);
